@@ -25,3 +25,6 @@ jobs:
 
       - name: Complete workflow
         run: echo "Continuous Integration completed successfully."
+        
+      - name: Show date
+        run: date
